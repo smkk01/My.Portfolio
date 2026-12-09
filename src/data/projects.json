@@ -35,10 +35,10 @@
   {
     "id": "aws-microservices",
     "title": "Event-Driven E-Commerce Backend",
-    "description": "An AWS CDK TypeScript project demonstrating an event-driven e-commerce backend with API Gateway, Lambda services, DynamoDB, EventBridge, and SQS.",
+    "description": "An AWS CDK TypeScript project demonstrating an event-driven e-commerce backend.",
     "image": "aws-microservices",
-    "technologies": ["AWS CDK", "TypeScript", "API Gateway", "AWS Lambda", "Amazon DynamoDB", "Amazon EventBridge", "Amazon SQS"],
-    "categories": ["Microservices", ".NET", "Cloud"],
+    "technologies": ["AWS CDK", "TypeScript", "API Gateway", "Lambda", "DynamoDB", "EventBridge", "SQS"],
+    "categories": ["Microservices", ".NET", "AWS SERVERLESS"],
     "github": "https://github.com/smkk01/aws-microservices.git",
     "live": "",
     "featured": true
