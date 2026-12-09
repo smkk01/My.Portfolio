@@ -16,10 +16,12 @@ import airlineImage from '../assets/images/project-airline.svg'
 import studentsImage from '../assets/images/project-students.svg'
 import inventoryImage from '../assets/images/project-inventory.svg'
 import crumbImage from '../assets/images/project-crumb.svg'
+import awsMicroservicesImage from '../assets/images/project-aws-microservices.svg'
 
 const images = {
   store: storeImage,
   crumb: crumbImage,
+  'aws-microservices': awsMicroservicesImage,
   'event-ease': eventEaseImage,
   mango: mangoImage,
   nibble: nibbleImage,
